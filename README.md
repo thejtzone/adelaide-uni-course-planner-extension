@@ -1,0 +1,1 @@
+# adelaide-uni-course-planner-extension
