@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Adelaide Uni Scraper",
+  "version": "0.1",
+  "description": "Scrapes class times from Adelaide Uni course pages",
+
+  "permissions": [
+    "tabs", 
+    "storage"
+  ],
+
+  "host_permissions": [
+    "https://adelaideuni.edu.au/*"
+  ],
+
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
